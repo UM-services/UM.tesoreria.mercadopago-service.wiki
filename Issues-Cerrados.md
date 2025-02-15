@@ -1,0 +1,391 @@
+# Issues Cerrados - Servicio MercadoPago
+
+## #25: docs(pages): add automatic documentation with GitHub Pages and Wiki
+**Creado:** 2025-02-15T12:30:57+00:00
+**Cerrado:** 2025-02-15T12:32:16+00:00
+
+**Milestone:** Documentación
+
+**Labels:** documentation, enhancement
+
+Implements automatic documentation system including:
+- GitHub Pages generation with Jekyll
+- Automatic Wiki updates from issues/milestones
+- Python scripts for documentation generation
+- Custom service banner
+- Cache and validation dependencies
+
+Added:
+- pages.yml workflow
+- Python scripts for docs/wiki generation
+- Jekyll configuration
+- Updated banner.txt
+- New Spring Boot dependencies
+
+Closes #24
+
+---
+
+## #24: Agregar documentación automática con GitHub Pages y Wiki
+**Creado:** 2025-02-15T12:27:29+00:00
+**Cerrado:** 2025-02-15T12:32:18+00:00
+
+**Milestone:** Documentación
+
+**Labels:** documentation, enhancement
+
+# Agregar documentación automática con GitHub Pages y Wiki
+
+## Descripción
+Se requiere implementar un sistema de documentación automática que incluya:
+- Generación de GitHub Pages
+- Actualización automática de Wiki
+- Integración con issues y milestones
+- Banner personalizado del servicio
+
+## Cambios Necesarios
+1. Nuevo workflow de GitHub Actions para Pages
+2. Scripts Python para generación de documentación
+3. Configuración de Jekyll para Pages
+4. Actualización del banner del servicio
+5. Nuevas dependencias en pom.xml para caché y validación
+
+## Detalles Técnicos
+- Workflow se ejecuta en:
+  - Push a main
+  - Cambios en issues/milestones 
+  - Cron diario
+  - Manual trigger
+- Scripts Python para:
+  - Fetch de datos de GitHub
+  - Generación de docs
+  - Actualización de wiki
+- Configuración Jekyll con tema Cayman
+- Nuevas dependencias Spring Boot:
+  - validation
+  - cache
+  - caffeine
+
+## Testing
+- Verificar generación correcta de Pages
+- Comprobar actualización automática de Wiki
+- Validar integración con issues/milestones
+- Probar triggers del workflow
+
+## Labels
+- documentation
+- enhancement
+- github-pages
+- wiki
+
+---
+
+## #23: chore(deps): update Spring Boot to 3.4.2 and OpenAPI to 2.8.4
+**Creado:** 2025-01-31T19:43:22+00:00
+**Cerrado:** 2025-01-31T19:43:49+00:00
+
+**Milestone:** Keep dependencies versions updated
+
+**Labels:** enhancement
+
+Update project dependencies to their latest stable versions:
+- Spring Boot from 3.4.1 to 3.4.2
+- SpringDoc OpenAPI UI from 2.7.0 to 2.8.4
+
+These updates include security patches and performance improvements. All tests have been executed and functionality remains stable.
+
+Closes #22
+
+---
+
+## #22: Actualizar dependencias de Spring Boot y OpenAPI
+**Creado:** 2025-01-31T19:38:56+00:00
+**Cerrado:** 2025-01-31T19:39:07+00:00
+
+**Milestone:** Keep dependencies versions updated
+
+**Labels:** enhancement
+
+## Descripción
+Se requiere actualizar las siguientes dependencias del proyecto:
+- Spring Boot de 3.4.1 a 3.4.2
+- SpringDoc OpenAPI UI de 2.7.0 a 2.8.4
+
+## Motivación
+- Mantener el proyecto actualizado con las últimas versiones estables
+- Incorporar correcciones de seguridad y mejoras de rendimiento
+- Asegurar compatibilidad con las últimas características
+
+## Cambios Específicos
+
+```xml
+<!-- Spring Boot -->
+<parent>
+<groupId>org.springframework.boot</groupId>
+<artifactId>spring-boot-starter-parent</artifactId>
+<version>3.4.2</version> <!-- Actualizado desde 3.4.1 -->
+</parent>
+<!-- OpenAPI -->
+<dependency>
+<groupId>org.springdoc</groupId>
+<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+<version>2.8.4</version> <!-- Actualizado desde 2.7.0 -->
+</dependency>
+```
+
+## Testing
+- Ejecutar suite completa de pruebas
+- Verificar que la documentación OpenAPI se genera correctamente
+- Validar que todas las funcionalidades existentes siguen operando normalmente
+
+## Changelog
+- Spring Boot 3.4.2: [Release Notes](https://github.com/spring-projects/spring-boot/releases/tag/v3.4.2)
+- SpringDoc OpenAPI 2.8.4: [Release Notes](https://github.com/springdoc/springdoc-openapi/releases/tag/v2.8.4)
+
+## Labels
+- dependencies
+- enhancement
+- spring-boot
+- openapi
+
+---
+
+## #21: build(deps): bump spring-boot-starter-parent from 3.4.0 to 3.4.1
+**Creado:** 2024-12-28T20:26:49+00:00
+**Cerrado:** 2024-12-28T20:27:00+00:00
+
+Sin descripción
+
+---
+
+## #20: Actualización de Spring Boot a la versión 3.4.1
+**Creado:** 2024-12-28T20:25:08+00:00
+**Cerrado:** 2024-12-28T20:27:01+00:00
+
+**Labels:** enhancement
+
+## 📦 Actualización de Spring Boot a la versión 3.4.1
+
+### Descripción
+Actualización de la versión de Spring Boot de 3.4.0 a 3.4.1 en el archivo `pom.xml`.
+
+### Cambios realizados
+- Se modificó la versión del `spring-boot-starter-parent` de `3.4.0` a `3.4.1`
+
+### Motivación
+Mantener el proyecto actualizado con la última versión de Spring Boot para beneficiarnos de:
+- Correcciones de bugs
+- Mejoras de seguridad
+- Optimizaciones de rendimiento
+
+### Tipo de cambio
+- [x] Actualización de dependencia
+- [ ] Nueva funcionalidad
+- [ ] Corrección de bug
+- [ ] Documentación
+
+### Checklist
+- [ ] Ejecutar suite de tests
+- [ ] Verificar que la aplicación inicia correctamente
+- [ ] Revisar logs en busca de errores
+- [ ] Actualizar documentación si es necesario
+
+### Referencias
+- [Spring Boot 3.4.1 Release Notes](https://github.com/spring-projects/spring-boot/releases/tag/v3.4.1)
+
+---
+
+## #19: fix(payment): use transactionAmount instead of totalPaidAmount
+**Creado:** 2024-12-15T20:37:19+00:00
+**Cerrado:** 2024-12-15T20:37:43+00:00
+
+The payment amount was being taken from totalPaidAmount which is an internal MercadoPago field. Changed to use transactionAmount which represents the actual transaction amount.
+
+BREAKING CHANGE: Payment amount calculation changed from totalPaidAmount to transactionAmount
+
+---
+
+## #18: Corregir campo de importe pagado en integración con MercadoPago
+**Creado:** 2024-12-15T20:35:21+00:00
+**Cerrado:** 2024-12-15T20:37:44+00:00
+
+**Labels:** bug, mercadopago, critical
+
+# Corregir campo de importe pagado en integración con MercadoPago
+
+## Descripción
+Actualmente, el servicio está tomando el importe pagado desde `totalPaidAmount` del objeto `transactionDetails` de MercadoPago, cuando debería utilizar `transactionAmount`. El campo `totalPaidAmount` es un dato interno de MercadoPago que puede no reflejar el monto real de la transacción.
+
+## Problema
+El uso de `totalPaidAmount` puede llevar a inconsistencias en los montos registrados, ya que:
+- Es un campo interno de MercadoPago
+- Puede incluir ajustes o cálculos internos que no corresponden al monto real de la transacción  
+- No representa el monto original de la operación
+
+## Solución
+Modificar `PaymentService.java` para utilizar `payment.getTransactionAmount()` en lugar de `payment.getTransactionDetails().getTotalPaidAmount()`.
+
+```java
+// Antes
+context.setImportePagado(payment.getTransactionDetails().getTotalPaidAmount());
+
+// Después
+context.setImportePagado(payment.getTransactionAmount());
+```
+
+## Impacto
+- Mejora la precisión en el registro de los montos de las transacciones
+- Asegura consistencia con el monto original de la operación
+- Evita posibles discrepancias en la conciliación de pagos
+
+## Testing
+- Verificar que los montos registrados coincidan con los montos originales de las transacciones
+- Realizar pruebas con diferentes tipos de pagos para asegurar la correcta captura del importe
+
+## Referencias
+- [Documentación de MercadoPago sobre Payment API](https://www.mercadopago.com.ar/developers/es/reference)
+
+## Labels
+- bug
+- integration  
+- mercadopago
+- critical
+
+---
+
+## #17: Desplazamiento del vencimiento 30 horas respecto del original
+**Creado:** 2024-12-09T09:01:46+00:00
+**Cerrado:** 2024-12-09T09:01:53+00:00
+
+Sin descripción
+
+---
+
+## #16: Upgrading versions spring boot 3.4.0 - spring cloud 2024.0.0 - spring…
+**Creado:** 2024-12-06T07:48:35+00:00
+**Cerrado:** 2024-12-06T07:48:42+00:00
+
+…doc 2.7.0
+
+---
+
+## #15: Agregado de schedule para chequeo de los enlaces
+**Creado:** 2024-12-02T09:36:45+00:00
+**Cerrado:** 2024-12-02T09:36:51+00:00
+
+Sin descripción
+
+---
+
+## #14: Agregado del chequeo de todos los enlaces activos de MP
+**Creado:** 2024-12-02T08:44:58+00:00
+**Cerrado:** 2024-12-02T08:46:03+00:00
+
+Sin descripción
+
+---
+
+## #13: Upgrading versions
+**Creado:** 2024-12-01T16:38:43+00:00
+**Cerrado:** 2024-12-01T16:38:52+00:00
+
+Sin descripción
+
+---
+
+## #12: Cambio en el expirationDateTo para que tome las 0 horas del día sigui…
+**Creado:** 2024-11-30T15:02:27+00:00
+**Cerrado:** 2024-11-30T15:02:36+00:00
+
+…ente del vencimiento
+
+---
+
+## #11: Cambios en la impresión del PDF y en la estructura del correo
+**Creado:** 2024-11-29T00:16:46+00:00
+**Cerrado:** 2024-11-29T00:16:53+00:00
+
+Sin descripción
+
+---
+
+## #10: Cambios para reutilizar el mismo enlace y evitar inconvenientes con p…
+**Creado:** 2024-11-23T15:53:34+00:00
+**Cerrado:** 2024-11-23T15:53:41+00:00
+
+…agos duplicados
+
+---
+
+## #9: Agregado de UNIVMENDOZA al statement_descriptor y eclusión de tickets
+**Creado:** 2024-11-19T16:21:00+00:00
+**Cerrado:** 2024-11-19T16:21:08+00:00
+
+Sin descripción
+
+---
+
+## #8: Separación de processPaymentContext
+**Creado:** 2024-11-16T15:36:14+00:00
+**Cerrado:** 2024-11-16T15:36:22+00:00
+
+Sin descripción
+
+---
+
+## #7: Processing Internal Payment
+**Creado:** 2024-11-14T22:30:06+00:00
+**Cerrado:** 2024-11-14T22:30:12+00:00
+
+Sin descripción
+
+---
+
+## #6: Cambio en update de MercadoPagoContext
+**Creado:** 2024-11-14T21:18:45+00:00
+**Cerrado:** 2024-11-14T21:18:52+00:00
+
+Sin descripción
+
+---
+
+## #5: Adding debug messages
+**Creado:** 2024-11-14T09:20:59+00:00
+**Cerrado:** 2024-11-14T09:21:06+00:00
+
+Sin descripción
+
+---
+
+## #4: Upgrading versions
+**Creado:** 2024-11-14T00:02:54+00:00
+**Cerrado:** 2024-11-14T00:03:00+00:00
+
+Sin descripción
+
+---
+
+## #3: Agregado de actualización de activo cuando se paga o se rechaza y pas…
+**Creado:** 2024-11-12T18:51:38+00:00
+**Cerrado:** 2024-11-12T18:51:46+00:00
+
+…o a modo binario
+
+---
+
+## #2: Agregado al contexto de MP de los campos de acreditación y status, má…
+**Creado:** 2024-11-11T18:12:48+00:00
+**Cerrado:** 2024-11-11T18:12:57+00:00
+
+…s el cambio de la fecha de vencimiento y guardado del id del pago de la chequera
+
+---
+
+## #1: 2024 10 30 listening hooks
+**Creado:** 2024-11-11T11:48:48+00:00
+**Cerrado:** 2024-11-11T11:48:56+00:00
+
+Sin descripción
+
+---
+
