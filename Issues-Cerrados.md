@@ -1,5 +1,74 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #27: feat(payment): add functionality to process approved payments without…
+**Creado:** 2025-02-18T23:46:02+00:00
+**Cerrado:** 2025-02-18T23:46:26+00:00
+
+**Milestone:** Fix & Clean
+
+**Labels:** bug, enhancement
+
+… ChequeraPago
+
+Implements new functionality to handle approved payments that weren't properly processed and don't have an associated ChequeraPago:
+- New endpoint in PaymentController to trigger the fix
+- New method in MercadoPagoContextClient to find unprocessed payments
+- New service method to process and update each payment
+- Added logging for better tracking
+
+This ensures all approved payments are properly registered in the system.
+
+Closes #26
+
+---
+
+## #26: Agregar funcionalidad para procesar pagos aprobados sin ChequeraPago
+**Creado:** 2025-02-18T23:41:02+00:00
+**Cerrado:** 2025-02-18T23:46:28+00:00
+
+**Milestone:** Fix & Clean
+
+**Labels:** bug, enhancement
+
+# Agregar funcionalidad para procesar pagos aprobados sin ChequeraPago
+
+## Descripción
+Se necesita implementar una funcionalidad para procesar pagos que fueron aprobados pero que no tienen un ChequeraPago asociado. Esto permitirá corregir inconsistencias en el sistema donde existen pagos aprobados que no fueron correctamente imputados.
+
+## Cambios Necesarios
+1. Nuevo endpoint en `PaymentController`:
+   - GET `/fix/payment/approved/without/chequera/pago`
+   - Método `fixPaymentApprovedWithoutChequeraPago()`
+
+2. Nuevo método en `MercadoPagoContextClient`:
+   - GET `/pagos/sin/imputar`
+   - Método `findAllSinImputar()`
+
+3. Nueva funcionalidad en `PaymentService`:
+   - Método `fixPaymentApprovedWithoutChequeraPago()`
+   - Inyección de `MercadoPagoContextClient`
+
+## Detalles Técnicos
+- El servicio buscará todos los pagos aprobados sin imputar
+- Por cada pago encontrado:
+  - Se registrará en los logs
+  - Se procesará usando `processApprovedPayment`
+  - Se actualizará el contexto con el ChequeraPago correspondiente
+
+## Testing
+- Verificar la correcta obtención de pagos sin imputar
+- Validar el procesamiento correcto de cada pago
+- Comprobar la actualización del contexto
+- Verificar logs de seguimiento
+
+## Labels
+- enhancement
+- fix
+- payment-processing
+- critical
+
+---
+
 ## #25: docs(pages): add automatic documentation with GitHub Pages and Wiki
 **Creado:** 2025-02-15T12:30:57+00:00
 **Cerrado:** 2025-02-15T12:32:16+00:00
