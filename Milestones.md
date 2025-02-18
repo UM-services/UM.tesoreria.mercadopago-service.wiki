@@ -14,3 +14,10 @@
 
 ---
 
+## Fix & Clean
+**Estado:** open
+
+**Descripción:** Sin descripción
+
+---
+
