@@ -21,3 +21,10 @@
 
 ---
 
+## Payment Process
+**Estado:** open
+
+**Descripción:** Sin descripción
+
+---
+
