@@ -1,5 +1,68 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #33: docs(readme): enhance documentation and update Spring Boot
+**Creado:** 2025-02-22T09:49:07+00:00
+**Cerrado:** 2025-02-22T09:49:39+00:00
+
+**Milestone:** Keep dependencies versions updated
+
+**Labels:** documentation, enhancement
+
+Improves project documentation and dependencies:
+- Add author information
+- Document available endpoints (Swagger/OpenAPI)
+- Detail development requirements
+- Update technology stack list
+- Upgrade Spring Boot from 3.4.2 to 3.4.3
+
+These changes improve project onboarding and maintainability.
+
+Closes #32
+
+---
+
+## #32: Mejorar documentación y actualizar Spring Boot
+**Creado:** 2025-02-22T09:46:52+00:00
+**Cerrado:** 2025-02-22T09:49:40+00:00
+
+**Milestone:** Keep dependencies versions updated
+
+**Labels:** documentation, enhancement
+
+# Mejorar documentación y actualizar Spring Boot
+
+## Descripción
+Se requiere mejorar la documentación del README y actualizar la versión de Spring Boot para mantener el proyecto al día.
+
+## Cambios Necesarios
+1. Agregar nuevas secciones al README:
+   - Información del autor
+   - Documentación de endpoints (Swagger/OpenAPI)
+   - Requisitos detallados de desarrollo
+   - Lista actualizada de tecnologías
+
+2. Actualizar dependencias:
+   - Spring Boot de 3.4.2 a 3.4.3
+
+## Beneficios
+- Mejor documentación para nuevos desarrolladores
+- Información más clara sobre endpoints disponibles
+- Requisitos de desarrollo explícitos
+- Dependencias actualizadas
+
+## Testing
+- Verificar compilación con Spring Boot 3.4.3
+- Validar enlaces en documentación
+- Comprobar acceso a Swagger UI
+- Verificar formato markdown
+
+## Labels
+- documentation
+- dependencies
+- enhancement
+
+---
+
 ## #31: refactor(logs): improve payment traceability in logs
 **Creado:** 2025-02-21T10:46:44+00:00
 **Cerrado:** 2025-02-21T10:47:19+00:00
