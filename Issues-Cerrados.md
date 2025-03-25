@@ -1,5 +1,13 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #34: issue pipeline prueba
+**Creado:** 2025-03-21T16:45:58+00:00
+**Cerrado:** 2025-03-25T23:53:25+00:00
+
+Sin descripción
+
+---
+
 ## #33: docs(readme): enhance documentation and update Spring Boot
 **Creado:** 2025-02-22T09:49:07+00:00
 **Cerrado:** 2025-02-22T09:49:39+00:00
