@@ -1,5 +1,17 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #47: feat: implementación de configuración de tarjetas de crédito por tipo…
+**Creado:** 2025-04-27T01:22:33+00:00
+**Cerrado:** 2025-04-27T01:23:34+00:00
+
+**Milestone:** Payment Process
+
+**Labels:** enhancement
+
+… de chequera - Agregado soporte para configuración de tarjetas de crédito por tipo de chequera - Integración con TipoChequeraMercadoPagoCreditCard para gestión de métodos de pago - Refactorización del servicio de preferencias - Eliminación del método checking_2024_11_12 - Actualización de documentación - Closes #45
+
+---
+
 ## #46: feat: implementación de configuración de tarjetas de crédito por tipo…
 **Creado:** 2025-04-27T00:52:09+00:00
 **Cerrado:** 2025-04-27T00:53:04+00:00
