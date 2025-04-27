@@ -1,5 +1,17 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #50: feat: mejora en el manejo de errores y logging de MercadoPago - Imple…
+**Creado:** 2025-04-27T15:20:38+00:00
+**Cerrado:** 2025-04-27T15:21:13+00:00
+
+**Milestone:** Payment Process
+
+**Labels:** bug
+
+…mentado logging detallado para errores de la API - Separado manejo de excepciones MPApiException y MPException - Agregado logging de detalles de la solicitud - Corregido uso de defaultPaymentMethodId - Closes #48
+
+---
+
 ## #49: feat: mejora en el manejo de errores y logging de MercadoPago - Imple…
 **Creado:** 2025-04-27T14:42:16+00:00
 **Cerrado:** 2025-04-27T14:42:41+00:00
