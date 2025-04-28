@@ -1,5 +1,17 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #51: Nuevo intento de configurar pago con TC
+**Creado:** 2025-04-28T19:32:39+00:00
+**Cerrado:** 2025-04-28T19:33:03+00:00
+
+**Milestone:** Payment Process
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #50: feat: mejora en el manejo de errores y logging de MercadoPago - Imple…
 **Creado:** 2025-04-27T15:20:38+00:00
 **Cerrado:** 2025-04-27T15:21:13+00:00
