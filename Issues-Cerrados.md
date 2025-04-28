@@ -1,5 +1,13 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #52: Eliminando default method para verificar si funciona
+**Creado:** 2025-04-28T22:54:22+00:00
+**Cerrado:** 2025-04-28T22:54:29+00:00
+
+Sin descripción
+
+---
+
 ## #51: Nuevo intento de configurar pago con TC
 **Creado:** 2025-04-28T19:32:39+00:00
 **Cerrado:** 2025-04-28T19:33:03+00:00
