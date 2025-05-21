@@ -1,5 +1,77 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #56: feat(deps): actualización de dependencias y mejora en búsqueda de tar…
+**Creado:** 2025-05-21T23:17:20+00:00
+**Cerrado:** 2025-05-21T23:17:45+00:00
+
+**Labels:** documentation, enhancement
+
+…jetas de crédito
+
+- Actualización de MercadoPago SDK Java a 2.4.0
+
+- Actualización de Springdoc OpenAPI a 2.8.8
+
+- Modificación del endpoint de TipoChequeraMercadoPagoCreditCard para soportar búsqueda por tipoChequeraId y alternativaId
+
+- Actualización de documentación en README y CHANGELOG
+
+- Deprecación del endpoint /tipoChequera/{tipoChequeraId}
+
+Closes #55
+
+---
+
+## #55: Actualización de dependencias y mejora en la búsqueda de configuración de tarjetas de crédito
+**Creado:** 2025-05-21T23:14:47+00:00
+**Cerrado:** 2025-05-21T23:17:47+00:00
+
+**Milestone:** Payment Process
+
+**Labels:** enhancement
+
+# Actualización de dependencias y mejora en la búsqueda de configuración de tarjetas de crédito
+
+## Descripción
+Se han realizado actualizaciones importantes en las dependencias del proyecto y se ha mejorado la funcionalidad de búsqueda de configuración de tarjetas de crédito para soportar búsquedas más específicas.
+
+## Cambios realizados
+
+### Actualizaciones de dependencias
+- Actualización de MercadoPago SDK Java de 2.2.0 a 2.4.0
+- Actualización de Springdoc OpenAPI de 2.8.6 a 2.8.8
+
+### Mejoras en la API
+- Modificación del endpoint de TipoChequeraMercadoPagoCreditCard para soportar búsqueda por tipoChequeraId y alternativaId
+- Reemplazo del endpoint `/tipoChequera/{tipoChequeraId}` por `/unique/{tipoChequeraId}/{alternativaId}`
+- Actualización del servicio de preferencias para utilizar el nuevo endpoint
+
+### Documentación
+- Actualización de badges en README.md
+- Actualización de CHANGELOG.md con los cambios realizados
+- Documentación de endpoints deprecados
+
+## Impacto
+- Mejora en la precisión de la búsqueda de configuración de tarjetas de crédito al considerar tanto el tipo de chequera como la alternativa
+- Actualización a versiones más recientes y estables de las dependencias
+- Mantenimiento de la compatibilidad con versiones anteriores mediante documentación clara de endpoints deprecados
+
+## Tipo de cambio
+- [x] Actualización de dependencias
+- [x] Mejora de funcionalidad
+- [x] Documentación
+
+## Etiquetas sugeridas
+- enhancement
+- dependencies
+- api-change
+- documentation
+
+## Relacionado con
+- Issue #53 (Mejora en el manejo de errores y configuración de pagos de MercadoPago)
+
+---
+
 ## #54: feat: mejora en el manejo de errores y configuración de pagos de Merc…
 **Creado:** 2025-05-07T00:01:53+00:00
 **Cerrado:** 2025-05-07T00:02:19+00:00
