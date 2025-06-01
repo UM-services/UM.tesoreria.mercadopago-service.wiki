@@ -1,5 +1,57 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #62: build(java): update Java version to 24 and related dependencies
+**Creado:** 2025-06-01T15:18:21+00:00
+**Cerrado:** 2025-06-01T15:21:47+00:00
+
+**Milestone:** Payment Process
+
+**Labels:** documentation, dependencies, ci
+
+Closes #61
+
+---
+
+## #61: Actualización de versión de Java y dependencias principales
+**Creado:** 2025-06-01T14:10:40+00:00
+**Cerrado:** 2025-06-01T15:21:48+00:00
+
+**Milestone:** Payment Process
+
+**Labels:** documentation, dependencies, ci
+
+### Cambios detectados respecto a origin/main
+
+- Actualización de la versión de Java de 21 a 24 en:
+  - pom.xml (`<java.version>`)
+  - Dockerfile y Dockerfile.local (imágenes base)
+  - .github/workflows/maven.yml (acción de CI)
+  - README.md (requisitos, badges, tecnologías)
+- Actualización de Spring Boot de 3.4.5 a 3.5.0 (pom.xml, README.md, badges)
+- Actualización de Spring Cloud de 2024.0.1 a 2025.0.0 (pom.xml, README.md, badges)
+- Actualización de Springdoc OpenAPI a 2.8.8 (README.md)
+- Actualización de dependencias reflejada en badges y secciones de README.md
+- Actualización de CHANGELOG.md para reflejar solo cambios recientes y su fuente
+- Mejoras de trazabilidad en README.md (sección de versiones y dependencias)
+
+#### Commits relevantes:
+- 88bfef2
+- 4e461ab
+- be2dcb9
+
+#### Labels sugeridos:
+- dependencies
+- documentation
+- ci
+
+_No se detecta milestone aplicable desde los commits. Si se requiere, por favor asignar manualmente._
+
+#### Fuente:
+- Toda la información proviene de git diff y git log. No se ha inventado ningún dato._
+
+
+---
+
 ## #60: fix: improve payment methods configuration - Add explicit handling of…
 **Creado:** 2025-05-26T23:53:50+00:00
 **Cerrado:** 2025-05-26T23:54:29+00:00
