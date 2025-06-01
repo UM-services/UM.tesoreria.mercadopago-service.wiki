@@ -1,5 +1,64 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #64: revert(java): revert Java version from 24 to 21
+**Creado:** 2025-06-01T15:43:39+00:00
+**Cerrado:** 2025-06-01T15:44:06+00:00
+
+**Milestone:** Payment Process
+
+**Labels:** bug
+
+- Revert Java version in GitHub Actions workflow
+
+- Revert Java version in Dockerfiles
+
+- Revert Java version in pom.xml
+
+- Update documentation to reflect Java 21
+
+- Update CHANGELOG with reversion details
+
+Closes #63
+
+---
+
+## #63: Revertir actualización de Java a versión 24
+**Creado:** 2025-06-01T15:34:50+00:00
+**Cerrado:** 2025-06-01T15:44:07+00:00
+
+**Milestone:** Payment Process
+
+**Labels:** documentation, dependencies, ci
+
+# Discrepancia en versión de Java
+
+## Estado actual
+
+### Configuración
+- pom.xml: java.version=21
+- Dockerfile: eclipse-temurin:21-jre-alpine
+- Dockerfile.local: maven:3-eclipse-temurin-21-alpine
+- maven.yml: java-version: '21'
+
+### Documentación
+- README.md: Java 24 (incorrecto)
+- CHANGELOG.md: entrada sobre Java 24 (02d7435)
+
+## Commits
+- 02d7435: build(java): update Java version to 24
+- 5d1d49d: Merge #62
+
+## Acciones
+1. Confirmar versión correcta de Java
+2. Corregir documentación
+3. Actualizar CHANGELOG
+
+## Referencias
+- Commit: 02d7435
+- PR: #62 
+
+---
+
 ## #62: build(java): update Java version to 24 and related dependencies
 **Creado:** 2025-06-01T15:18:21+00:00
 **Cerrado:** 2025-06-01T15:21:47+00:00
