@@ -1,5 +1,50 @@
 # Issues Cerrados - Servicio MercadoPago
 
+## #71: Mejora visual y navegación en la documentación de GitHub Pages
+**Creado:** 2025-06-01T18:32:42+00:00
+**Cerrado:** 2025-06-01T18:33:21+00:00
+
+**Milestone:** Documentación
+
+**Labels:** documentation, enhancement
+
+Este pull request implementa la mejora visual y de navegación descrita en la [issue #70](https://github.com/UM-services/UM.tesoreria.mercadopago-service/issues/70).\n\n- Agrega navegación lateral y configuración de sass en _config.yml\n- Mejora la landing page con callouts y enlaces destacados\n\nCloses #70
+
+---
+
+## #70: Mejora visual y de navegación en la documentación de GitHub Pages
+**Creado:** 2025-06-01T18:28:58+00:00
+**Cerrado:** 2025-06-01T18:33:22+00:00
+
+**Milestone:** Documentación
+
+**Labels:** documentation, enhancement
+
+## Mejora visual y de navegación en la documentación
+
+### Descripción
+Se realizaron mejoras en la configuración y el contenido de la documentación publicada en GitHub Pages para aprovechar mejor las capacidades del tema Just the Docs.
+
+### Cambios realizados
+- Se agregó configuración de navegación lateral (`nav:`) en `_config.yml`.
+- Se aseguró la carga de estilos personalizados (`custom.scss`) mediante la sección `sass` en `_config.yml`.
+- Se mejoró la landing page (`index.md`) usando callouts, listas visuales y enlaces destacados.
+- Se reorganizó la información para una experiencia de usuario más clara y atractiva.
+
+### Resultado esperado
+- La documentación se ve más profesional y es más fácil de navegar.
+- Los estilos personalizados y la navegación lateral funcionan correctamente.
+
+### Archivos modificados
+- `docs/_config.yml`
+- `docs/index.md`
+
+### Labels sugeridos
+- documentation
+- enhancement 
+
+---
+
 ## #69: ci(workflow): build manual de Jekyll para soportar temas personalizad…
 **Creado:** 2025-06-01T18:16:17+00:00
 **Cerrado:** 2025-06-01T18:16:57+00:00
