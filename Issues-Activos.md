@@ -5,7 +5,32 @@
 
 **Labels:** documentation, dependencies, ci
 
-Discrepancia en versión de Java\n\nEstado actual\n\nConfiguración\n- pom.xml: java.version=21\n- Dockerfile: eclipse-temurin:21-jre-alpine\n- Dockerfile.local: maven:3-eclipse-temurin-21-alpine\n- maven.yml: java-version: '21'\n\nDocumentación\n- README.md: Java 24 (incorrecto)\n- CHANGELOG.md: entrada sobre Java 24 (02d7435)\n\nCommits\n- 02d7435: build(java): update Java version to 24\n- 5d1d49d: Merge #62\n\nAcciones\n1. Confirmar versión correcta de Java\n2. Corregir documentación\n3. Actualizar CHANGELOG\n\nReferencias\n- Commit: 02d7435\n- PR: #62
+# Discrepancia en versión de Java
+
+## Estado actual
+
+### Configuración
+- pom.xml: java.version=21
+- Dockerfile: eclipse-temurin:21-jre-alpine
+- Dockerfile.local: maven:3-eclipse-temurin-21-alpine
+- maven.yml: java-version: '21'
+
+### Documentación
+- README.md: Java 24 (incorrecto)
+- CHANGELOG.md: entrada sobre Java 24 (02d7435)
+
+## Commits
+- 02d7435: build(java): update Java version to 24
+- 5d1d49d: Merge #62
+
+## Acciones
+1. Confirmar versión correcta de Java
+2. Corregir documentación
+3. Actualizar CHANGELOG
+
+## Referencias
+- Commit: 02d7435
+- PR: #62 
 
 ---
 
