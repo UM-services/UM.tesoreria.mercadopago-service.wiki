@@ -1,9 +1,15 @@
-# UM Tesorería MercadoPago Service Wiki
+# 📋 Wiki del Proyecto UM Tesorería MercadoPago Service
 
-Bienvenido a la Wiki del servicio de integración con MercadoPago de UM Tesorería.
+Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
 
-## Navegación Rápida
+Toda la **documentación detallada, interactiva y actualizada** se encuentra en nuestro sitio de **GitHub Pages**.
 
-- [[Milestones]]
-- [[Issues-Activos]]
-- [[Issues-Cerrados]]
+## ➡️ [Acceder a la Documentación Principal](https://um-services.github.io/UM.tesoreria.mercadopago-service/)
+
+---
+
+### Accesos Directos a GitHub
+
+*   **[Issues](https://github.com/UM-services/UM.tesoreria.mercadopago-service/issues)**: Ver todos los issues, abiertos y cerrados.
+*   **[Pull Requests](https://github.com/UM-services/UM.tesoreria.mercadopago-service/pulls)**: Ver todos los Pull Requests.
+*   **[Milestones](https://github.com/UM-services/UM.tesoreria.mercadopago-service/milestones)**: Ver el progreso de los hitos del proyecto.
